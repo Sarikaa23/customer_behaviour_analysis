@@ -1,1 +1,4 @@
 # customer_behaviour_analysis
+This project presents a complete end-to-end data analytics workflow focused on analyzing customer shopping behavior using real-world transactional data. The analysis starts with data cleaning, preprocessing, and exploratory data analysis in Python to ensure data accuracy and uncover initial trends. The processed data is then stored in a SQL database, where structured queries are used to answer key business questions related to customer segmentation, purchasing patterns, discounts, subscriptions, and revenue contribution.
+
+The final stage involves building an interactive Power BI dashboard to visually communicate insights and support data-driven decision-making. The project concludes with clear business recommendations aimed at improving customer retention, product positioning, and overall revenue strategy.
